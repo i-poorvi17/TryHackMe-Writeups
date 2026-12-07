@@ -1,28 +1,32 @@
 # TryHackMe Writeups
 
 ## About TryHackMe
-[TryHackMe](https://tryhackme.com) is a hands-on cybersecurity learning platform that teaches concepts through gamified, browser-based labs called "rooms." Instead of pure theory, it lets learners practice real skills — Linux, networking, web exploitation, digital forensics, and more — in safe, guided virtual environments. It's widely used by beginners and professionals alike to build practical, job-relevant security skills.
+[TryHackMe](https://tryhackme.com) is a hands-on cybersecurity learning platform that teaches concepts through browser-based labs called "rooms". Instead of pure theory, learners practise real skills in guided virtual environments: Linux, networking, web security, traffic analysis, and more.
 
-This repository contains my personal notes and writeups from TryHackMe rooms, documented as part of my ongoing journey into cybersecurity — with a focus on penetration testing and offensive security.
+This repository holds my personal notes and writeups from TryHackMe rooms, written as I build practical skills in networking and cybersecurity. They focus on **methodology and what I learned**, not on answers or flags.
 
 ## About Me
-B.Tech CSE student specializing in cybersecurity, currently building hands-on skills through TryHackMe and Hack The Box, working toward a career in penetration testing / red teaming.
+B.Tech CSE student specialising in cybersecurity, working toward a career in networking and security.
 
-## What's in Here
-Each writeup covers:
-- **Concept/Room objective** — what the room was designed to teach
-- **Key learnings** — tools, techniques, and concepts covered
-- **Notes** — my own understanding, explained in my own words
+## Writeups
+| Topic | What it covers | Link |
+|---|---|---|
+| Pre Security | Foundations: networking, web, Linux, Windows | [presecurity.md](presecurity.md) |
+| Wireshark | Interface, filters, stream inspection, traffic analysis | [wireshark.md](wireshark.md) |
+| Carnage (Challenge) | Investigating a phishing-led infection from a packet capture | [Carnage.md](Carnage.md) |
 
+*(Advent of Cyber 2026 notes will be added in an `AoC-2026` folder.)*
 
-## Current Progress
-🔹 TryHackMe Rank: Sapphire
-🔹 Actively progressing through the Cyber Security 101 path
+## Skills Practised
+- Network traffic analysis with Wireshark (filters, TCP/HTTP streams, protocol statistics)
+- Investigating suspicious activity in packet captures
+- Using VirusTotal to check suspicious IPs and files
+- Linux, networking and security fundamentals
 
 ## Connect
 - TryHackMe: [tryhackme.com/p/PoorviAgrawal](https://tryhackme.com/p/PoorviAgrawal)
-- LinkedIn: [linkedin.com/in/poorvi-agrawal-a0809732a](https://linkedin.com/in/poorvi-agrawal-a0809732a/)
+- LinkedIn: [linkedin.com/in/poorvi-agrawal-a0809732a](https://www.linkedin.com/in/poorvi-agrawal-a0809732a/)
 - GitHub: [github.com/i-poorvi17](https://github.com/i-poorvi17)
 
 ---
-*Note: These are personal learning notes, not official walkthroughs. They reflect my own understanding as I progress through each topic.*
+*These are personal learning notes, not official walkthroughs. Room answers and flags are intentionally not included.*
