@@ -8,7 +8,7 @@ First Day USER ACCOUNT , he tried to know the suspicious accounts and unauthoris
 Differnce of User Account and Administrator account  
 
 ## What I did
-1. ![alt text](images/image-1.png)
+1. 1. ![Day 1 screenshot](C:\Users\poorv\OneDrive\Documents\GitHub\THM writeups\images\image-1.png)
 2. checked the emails
 3. find the imposter account
 
