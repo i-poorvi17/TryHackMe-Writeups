@@ -1,4 +1,4 @@
-# Advent of Cyber 2026 - Day XX: [Room title]
+# Advent of Cyber 2026 - Day 01: Who's Home
 
 **Platform:** TryHackMe | **Event:** Advent of Cyber 2026 | **Topic:** Who's Home
 
@@ -8,7 +8,7 @@ First Day USER ACCOUNT , he tried to know the suspicious accounts and unauthoris
 Differnce of User Account and Administrator account  
 
 ## What I did
-1. 1. ![Day 1 screenshot](C:\Users\poorv\OneDrive\Documents\GitHub\THM writeups\images\image-1.png)
+1. ![Day 1 screenshot](../images/image-1.png)
 2. checked the emails
 3. find the imposter account
 
